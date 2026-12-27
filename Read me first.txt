@@ -7,7 +7,8 @@ Charmera) each time you connect it.
 INSTALL
 1. Drag KODUCK Quackmera onto the Applications folder.
 2. Open KODUCK Quackmera from Applications. macOS will say it can't verify the app,
-   because it was made at home and not registered with Apple. Click Done.
+   because it was made at home and not registered with Apple. Click Done,
+   not Move to Trash.
 3. Open System Settings > Privacy & Security, scroll down to the message about
    KODUCK Quackmera and click Open Anyway. You only do this once.
 4. Connect your camera, or put its SD card in the card reader, and click Add

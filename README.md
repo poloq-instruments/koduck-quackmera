@@ -41,7 +41,7 @@ The artwork fills in from left to right as your photos are copied. Every design 
 ## Install
 
 1. Download **KODUCK-Quackmera.dmg** from the [latest release](https://github.com/poloq-instruments/koduck-quackmera/releases/latest), open it, and drag the app onto Applications.
-2. Open the app from Applications. macOS will say it can't verify it. Click **Done**.
+2. Open the app from Applications. macOS will say it couldn't verify the app. That's expected: click **Done**, not Move to Trash.
 3. Go to **System Settings › Privacy & Security**, scroll down to the message about KODUCK Quackmera, and click **Open Anyway**. You only do this once per version.
 4. Connect your camera and click **Add** next to it. Choose a design and a folder, then click **Start**. If macOS asks for access to the camera or the folder, click **Allow**.
 
