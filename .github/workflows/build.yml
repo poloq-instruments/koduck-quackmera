@@ -1,0 +1,30 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test
+        run: ./scripts/test.sh
+      - name: Build
+        run: ./build.sh --dmg
+      - name: Check that it runs on Apple silicon and Intel
+        run: lipo "build/KODUCK Quackmera.app/Contents/MacOS/KODUCK Quackmera" -verify_arch arm64 x86_64
+      - uses: actions/upload-artifact@v7
+        with:
+          name: KODUCK Quackmera
+          path: build/KODUCK Quackmera.dmg

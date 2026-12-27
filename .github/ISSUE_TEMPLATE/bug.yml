@@ -1,0 +1,49 @@
+name: Something went wrong
+description: A photo wasn't copied, the app didn't open, or it did something odd
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen too?
+      placeholder: |
+        1. Connect the camera
+        2. …
+  - type: input
+    id: camera
+    attributes:
+      label: Camera
+      placeholder: Kodak Charmera, connected by USB
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      description: Apple menu › About This Mac
+      placeholder: MacBook Air M3, macOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Select the app in Finder and press ⌘I
+      placeholder: 1.0.0
+  - type: dropdown
+    id: folder
+    attributes:
+      label: Where are photos saved?
+      options: [A folder on this Mac, An external disk, A network share]
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The last lines of `~/Library/Logs/KODUCK Quackmera.log`, if it exists. It can contain folder and server names, so check it first.
+      render: text

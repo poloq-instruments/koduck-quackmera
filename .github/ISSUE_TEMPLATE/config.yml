@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Troubleshooting
+    url: https://github.com/poloq-instruments/koduck-quackmera/blob/main/docs/troubleshooting.md
+    about: Answers to the most common problems

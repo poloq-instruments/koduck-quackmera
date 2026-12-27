@@ -1,0 +1,30 @@
+KODUCK QUACKMERA
+Keychain photo import
+
+Copies new photos from your keychain camera (such as the Kodak
+Charmera) each time you connect it.
+
+INSTALL
+1. Drag KODUCK Quackmera onto the Applications folder.
+2. Open KODUCK Quackmera from Applications. macOS will say it can't verify the app,
+   because it was made at home and not registered with Apple. Click Done.
+3. Open System Settings > Privacy & Security, scroll down to the message about
+   KODUCK Quackmera and click Open Anyway. You only do this once.
+4. Connect your camera, or put its SD card in the card reader, and click Add
+   next to it. Pick its design and where to save its photos, then click Start.
+   When macOS asks for access to the camera or the folder, click Allow.
+
+USE
+Connect the camera. A window shows the photos being copied, and then you can
+click Eject. Nothing is ever deleted from the camera.
+Only cameras and cards you added are imported. Any other drive is ignored.
+Click the gear in that window to add more cameras, or to change their names,
+designs and folders. Cameras that share a folder are kept together.
+If you format or replace a card, add it again.
+
+TO REMOVE IT
+Open the gear, untick "Open automatically", then put the app in the Bin.
+
+This is a free hobby project. It is not made by, or connected with, Kodak.
+
+Source code and help: github.com/poloq-instruments/koduck-quackmera

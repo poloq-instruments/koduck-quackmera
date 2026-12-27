@@ -1,0 +1,32 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test
+        run: ./scripts/test.sh
+      - name: Build
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}" ./build.sh --dmg
+          cd build
+          mv "KODUCK Quackmera.dmg" KODUCK-Quackmera.dmg
+          shasum -a 256 KODUCK-Quackmera.dmg > KODUCK-Quackmera.dmg.sha256
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk -v version="## ${GITHUB_REF_NAME#v}" '$0 == version { found = 1; next } /^## / { found = 0 } found' CHANGELOG.md > notes.md
+          grep -q . notes.md || { echo "No notes for $GITHUB_REF_NAME in CHANGELOG.md"; exit 1; }
+          printf '\n**New here?** The [install steps](https://github.com/%s#install) explain the warning macOS shows the first time.\n' "$GITHUB_REPOSITORY" >> notes.md
+          gh release create "$GITHUB_REF_NAME" --title "KODUCK Quackmera ${GITHUB_REF_NAME#v}" --notes-file notes.md \
+            build/KODUCK-Quackmera.dmg build/KODUCK-Quackmera.dmg.sha256

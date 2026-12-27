@@ -1,0 +1,37 @@
+name: Camera or Mac report
+description: Tell us how the app works with your camera or your Mac, even if everything is fine
+labels: [camera report]
+body:
+  - type: input
+    id: camera
+    attributes:
+      label: Camera
+      placeholder: Kodak Charmera, Millennium edition
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How did you connect it?
+      options: [USB cable, Card reader]
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options: [Everything worked, Some things worked, It didn't work]
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      description: Apple menu › About This Mac
+      placeholder: iMac 2019 (Intel), macOS 13.6
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
