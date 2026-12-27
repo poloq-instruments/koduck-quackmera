@@ -137,6 +137,12 @@ Bug reports, camera reports, new designs and fixes are all welcome. [CONTRIBUTIN
 
 **What's been tested:** the app has been used with a Kodak Charmera, on an Apple silicon Mac with macOS 26. It's built for Intel Macs and for macOS 12 and later too, but those are waiting for someone to try them. If that's you, please [say how it went](https://github.com/poloq-instruments/koduck-quackmera/issues/new?template=camera.yml).
 
+## Buy me a coffee
+
+The app is free and stays free. If it saved you some time and you'd like to say thanks:
+
+<a href="https://buymeacoffee.com/poloq"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+
 ## Licence
 
 [MIT](LICENSE). Do what you like with it.
